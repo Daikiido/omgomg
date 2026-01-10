@@ -1,6 +1,6 @@
 # Listener HTTP pour RCE
 $listener = New-Object System.Net.HttpListener
-$listener.Prefixes.Add("http://+:8080/")
+$listener.Prefixes.Add("http://localhost:8888/")
 
 try {
     $listener.Start()
