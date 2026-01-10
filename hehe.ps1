@@ -4,7 +4,7 @@
 
 $port = 8080   # port d'écoute
 $listener = New-Object System.Net.HttpListener
-$listener.Prefixes.Add("http://172.20.10.5:$port/")
+$listener.Prefixes.Add("http://+:$port/")
 $listener.Start()
 
 while ($true) {
